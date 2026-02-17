@@ -1,0 +1,83 @@
+/* ===== VARIABLES Y FUENTES ===== */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap');
+
+:root {
+    --rojo-mexicano: #D32F2F;
+    --amarillo-mostaza: #FFB300;
+    --crema: #FFF8E7;
+    --gris-oscuro: #1E1E1E;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--crema);
+    color: #333;
+}
+
+/* ===== PERSONALIZACIÓN DE BOOTSTRAP ===== */
+.navbar {
+    background-color: var(--gris-oscuro) !important;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.btn-primary {
+    background-color: var(--rojo-mexicano);
+    border-color: var(--rojo-mexicano);
+}
+
+.btn-primary:hover {
+    background-color: #B71C1C;
+    border-color: #B71C1C;
+}
+
+.btn-warning {
+    background-color: var(--amarillo-mostaza);
+    border-color: var(--amarillo-mostaza);
+    color: #000;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-title {
+    color: var(--rojo-mexicano);
+    font-weight: 700;
+}
+
+.contact-card {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* ===== ESTILOS ADICIONALES ===== */
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 250px;
+    }
+}
+
+footer p {
+    margin-bottom: 0;
+}
+
+footer .small {
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
